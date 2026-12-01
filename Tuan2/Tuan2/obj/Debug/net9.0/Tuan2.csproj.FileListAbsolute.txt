@@ -1,0 +1,14 @@
+D:\BaitapWD\Tuan2\Tuan2\bin\Debug\net9.0\Tuan2.exe
+D:\BaitapWD\Tuan2\Tuan2\bin\Debug\net9.0\Tuan2.deps.json
+D:\BaitapWD\Tuan2\Tuan2\bin\Debug\net9.0\Tuan2.runtimeconfig.json
+D:\BaitapWD\Tuan2\Tuan2\bin\Debug\net9.0\Tuan2.dll
+D:\BaitapWD\Tuan2\Tuan2\bin\Debug\net9.0\Tuan2.pdb
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\Tuan2.GeneratedMSBuildEditorConfig.editorconfig
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\Tuan2.AssemblyInfoInputs.cache
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\Tuan2.AssemblyInfo.cs
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\Tuan2.csproj.CoreCompileInputs.cache
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\Tuan2.dll
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\refint\Tuan2.dll
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\Tuan2.pdb
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\Tuan2.genruntimeconfig.cache
+D:\BaitapWD\Tuan2\Tuan2\obj\Debug\net9.0\ref\Tuan2.dll
