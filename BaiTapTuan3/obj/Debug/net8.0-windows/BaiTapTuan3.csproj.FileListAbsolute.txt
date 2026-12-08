@@ -1,0 +1,16 @@
+D:\BaitapWD\Buoi3\BaiTapTuan3\bin\Debug\net8.0-windows\BaiTapTuan3.exe
+D:\BaitapWD\Buoi3\BaiTapTuan3\bin\Debug\net8.0-windows\BaiTapTuan3.deps.json
+D:\BaitapWD\Buoi3\BaiTapTuan3\bin\Debug\net8.0-windows\BaiTapTuan3.runtimeconfig.json
+D:\BaitapWD\Buoi3\BaiTapTuan3\bin\Debug\net8.0-windows\BaiTapTuan3.dll
+D:\BaitapWD\Buoi3\BaiTapTuan3\bin\Debug\net8.0-windows\BaiTapTuan3.pdb
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.Form1.resources
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.csproj.GenerateResource.cache
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.GeneratedMSBuildEditorConfig.editorconfig
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.AssemblyInfoInputs.cache
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.AssemblyInfo.cs
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.csproj.CoreCompileInputs.cache
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.dll
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\refint\BaiTapTuan3.dll
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.pdb
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\BaiTapTuan3.genruntimeconfig.cache
+D:\BaitapWD\Buoi3\BaiTapTuan3\obj\Debug\net8.0-windows\ref\BaiTapTuan3.dll
