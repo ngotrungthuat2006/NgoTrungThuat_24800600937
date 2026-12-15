@@ -1,0 +1,17 @@
+D:\BaitapWD\Tuan4\Buoi4\bin\Debug\net8.0-windows\Buoi4.exe
+D:\BaitapWD\Tuan4\Buoi4\bin\Debug\net8.0-windows\Buoi4.deps.json
+D:\BaitapWD\Tuan4\Buoi4\bin\Debug\net8.0-windows\Buoi4.runtimeconfig.json
+D:\BaitapWD\Tuan4\Buoi4\bin\Debug\net8.0-windows\Buoi4.dll
+D:\BaitapWD\Tuan4\Buoi4\bin\Debug\net8.0-windows\Buoi4.pdb
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.Form1.resources
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.csproj.GenerateResource.cache
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.GeneratedMSBuildEditorConfig.editorconfig
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.AssemblyInfoInputs.cache
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.AssemblyInfo.cs
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.csproj.CoreCompileInputs.cache
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.dll
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\refint\Buoi4.dll
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.pdb
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.genruntimeconfig.cache
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\ref\Buoi4.dll
+D:\BaitapWD\Tuan4\Buoi4\obj\Debug\net8.0-windows\Buoi4.FormNhanVien.resources
